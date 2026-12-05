@@ -1,0 +1,14 @@
+# Environment & secrets
+.env
+.streamlit/secrets.toml
+
+# Local vector cache (rebuilt automatically from wiki/)
+.cache/
+
+# Python artifacts & virtual environments
+__pycache__/
+.venv/
+venv/
+*.pyc
+*.pyo
+*.pyd

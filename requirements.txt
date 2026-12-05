@@ -1,0 +1,18 @@
+# CPU-only PyTorch index to avoid multi-GB CUDA downloads on cloud/CPU environments
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Web UI & Configuration
+streamlit>=1.35.0
+python-dotenv>=1.0.0
+pyyaml>=6.0.1
+
+# AI Inference & Local Embeddings
+groq>=0.9.0
+torch>=2.2.0
+sentence-transformers>=3.0.0
+numpy>=1.26.0
+
+# Content Ingestion & Parsing
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+pypdf>=4.0.0

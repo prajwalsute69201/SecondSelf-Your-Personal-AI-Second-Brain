@@ -1,0 +1,16 @@
+{
+  "id": "20261204T144734Z_09eab586",
+  "created_at": "2026-12-04T14:47:34.605888+00:00",
+  "source_type": "note",
+  "source_origin": "cli",
+  "title_hint": "Q3 Hackathon Retrospective",
+  "raw_content": "Q3 Hackathon Retrospective (Completed): Shipped a prototype PDF summarizer using OpenAI embeddings and ChromaDB. Main lesson learned: external vector DB daemons add Windows deployment friction; two-file NumPy + JSON cache is simpler for under 10k notes.",
+  "extracted_text": "Q3 Hackathon Retrospective (Completed): Shipped a prototype PDF summarizer using OpenAI embeddings and ChromaDB. Main lesson learned: external vector DB daemons add Windows deployment friction; two-file NumPy + JSON cache is simpler for under 10k notes.",
+  "asset_path": null,
+  "content_hash": "sha256:d36dc5f0148d616e376d638d4c797aaca8a0927df9d54cb10b6665544db2a360",
+  "pipeline_state": {
+    "classified": true,
+    "wiki_path": "wiki/Archives/q3-hackathon-retrospective-09eab586.md",
+    "last_error": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "20261204T144734Z_41d0567b",
+  "created_at": "2026-12-04T14:47:34.028681+00:00",
+  "source_type": "note",
+  "source_origin": "cli",
+  "title_hint": "Cosine Similarity and Embedding Normalization",
+  "raw_content": "Cosine Similarity and Embedding Normalization: When sentence-transformers outputs L2-normalized 384-d float32 vectors, cosine similarity reduces to a single dot product E @ q. Masking the diagonal to -1 prevents self-links and top-K capping prevents hairball graphs.",
+  "extracted_text": "Cosine Similarity and Embedding Normalization: When sentence-transformers outputs L2-normalized 384-d float32 vectors, cosine similarity reduces to a single dot product E @ q. Masking the diagonal to -1 prevents self-links and top-K capping prevents hairball graphs.",
+  "asset_path": null,
+  "content_hash": "sha256:ca29899f14810716b45dd21b7ac9b58bb9dfbbba7178bff3176dc64b83e4815f",
+  "pipeline_state": {
+    "classified": true,
+    "wiki_path": "wiki/Resources/cosine-similarity-and-embedding-normalization-41d0567b.md",
+    "last_error": null
+  }
+}
